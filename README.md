@@ -55,7 +55,9 @@ In the workbook, blue cells are inputs. Change a threshold, a severity or a like
 
 - IFC Performance Standards on Environmental and Social Sustainability, effective 1 January 2012 (PS1 to PS8): Scope points, checklist and paragraph references for every finding.
 - IFC Policy on Environmental and Social Sustainability, 1 January 2012: Risk category (A, B or C).
-- IFC Exclusion List (2007), amended 8 December 2025: Screen before diligence starts.
+- IFC Exclusion List (2007), amended 8 December 2025: Screen before diligence starts. The amendment removed radioactive materials and applies to deals mandated after 31 December 2025.
+- IFC Environmental and Social Review Summaries (ESRS), for example Salcomp India (project 48857): Benchmark for report structure and ESAP
+- IFC, EBRD and CDC, Addressing Gender-Based Violence and Harassment: Emerging Good Practice for the Private Sector (2020): Framing of the POSH finding
 - 2X Criteria Reference Guide, February 2024 (2X Global): Gender lens check: five criteria, Basic 2X ESG, Governance and Accountability.
 - IRIS+ Core Metrics, version 5.3c (GIIN): Impact metric IDs.
 - Operating Principles for Impact Management, April 2019: Principle 4: assess expected impact on five dimensions.

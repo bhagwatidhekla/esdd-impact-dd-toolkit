@@ -1,6 +1,6 @@
 esap_id,finding_id,action,deadline,cost_lakh,completion_evidence
 A01,F2.1,"Move the three workers under 18 off night shift and away from the press hall at once, keep their pay, and verify ages for all contract workers",Before disbursement,1.0,Age records for every contract worker; no one under 18 at night or near presses
-A02,F2.2,Pay arrears to the 21 workers paid below the minimum wage and fix the contractor rate,Before disbursement,ARREARS,Payment proof per worker; March 2027 payroll at or above minimum
+A02,F2.2,"Pay arrears to the 21 workers paid below the minimum wage, raise every contract rate to at least the UP rates in force from 1 April 2026 (Rs 11,313.65 unskilled, Rs 12,445.00 semi-skilled, Rs 13,940.37 skilled a month) or any later notification, and pay any shortfall since April 2026",Before disbursement,ARREARS,Payment proof per worker; April to November 2026 payroll reconciled to the new rates; next payroll at or above minimum
 A03,F2.4,"Return identity documents, stop compulsory Sunday shifts, and confirm through worker interviews",Before disbursement,0.5,Signed worker statements; interview record by an independent party
 A04,F4.1,Apply for and obtain the fire safety certificate; fix fire system gaps found in the inspection,Before disbursement,15.0,Valid fire NOC
 A05,F3.4,"Stop using the PFAS-based agent in EU grades, switch to a PFAS-free barrier, and retest to EU limits",Before disbursement,35.0,Purchase records with no PFAS agent; lab results below PPWR limits

@@ -18,6 +18,7 @@ Each finding rests on one indicator calculated from the data room. Key rules:
 
 - Minimum wage: March 2026 gross wage against the UP rate for the worker's skill grade (Unskilled Rs 11,021, Semi-skilled Rs 12,123, Skilled Rs 13,580 a month).
 - Wage arrears: monthly shortfall x 6 months (assumption A4).
+- Rates since April 2026: UP raised the minimum wage from 1 April 2026 (notified 25 March 2026) to Rs 11,313.65, Rs 12,445.00 and Rs 13,940.37. If March 2026 wages did not change, 49 workers would be below the new rates, with a monthly gap of Rs 24,063. The data room has no payroll after March 2026, so the six-month arrears figure is a floor, and ESAP A02 now covers the new rates and the shortfall since April 2026.
 - Long hours: a week above 60 hours including overtime (assumption A3).
 - LTIFR: lost time and serious injuries per million hours worked (assumption A9).
 - Water: monthly withdrawal against 150 kL a day x days in the month.
@@ -75,6 +76,18 @@ IRIS+ 5.3c metrics where data exists, and the five dimensions of impact (what, w
 - **A8** FTE equals headcount: all workers are full time. Basis: Roster shows no part-time workers.
 - **A9** Lost time injury frequency rate counts lost time and serious injuries per million hours worked. Basis: Common practice.
 
-## 10. Checks
+## 10. How it compares with real ESDD disclosures
+
+Compared with IFC's public Environmental and Social Review Summaries for Indian manufacturing projects (for example Salcomp India, project 48857, Category B):
+
+| IFC ESRS practice | This toolkit |
+|---|---|
+| States the scope of review: documents, meetings, site visit, third-party labour audit | Living report now opens with a scope of review section |
+| Lists applicable Performance Standards; some summaries leave out why PS5 to PS8 do not apply | Each PS5 to PS8 is screened out with a reason and a document ID |
+| ESAP with action and completion date only | ESAP adds cost, closing evidence, rating and red flag status for each action |
+| Grievance and stakeholder engagement section, including the lender's own complaint channel | Living report now has a stakeholder engagement and grievance channels section |
+| Contract workers' access to grievance channels called out | Same finding (F1.2), with contract workers' distrust of the contractor channel |
+
+## 11. Checks
 
 The Excel workbook recomputes every indicator, finding, rating, red flag, ESAP cost and 2X result with live formulas. The Checks sheet compares 168 values with `esdd.py`; all pass.
