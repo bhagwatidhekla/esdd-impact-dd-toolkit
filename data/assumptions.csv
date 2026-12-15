@@ -1,0 +1,10 @@
+assumption_id,assumption,basis
+A1,"Risk score = severity x likelihood, each on a 1 to 4 scale; High 9 or more, Medium 4 to 8, Low 3 or less",Common ESDD practice; IFC PS do not set a scoring scale
+A2,"A red flag is a High finding in one of these groups: child labour, forced labour, serious injury, operating without a permit, legal non-compliance, market access",Investor practice
+A3,Weekly hours above 60 including overtime are excessive,ETI Base Code clause 6 (60 hour benchmark); state rules under the OSH Code 2020 vary
+A4,"Wage arrears are counted for October 2025 to March 2026 only (6 months), at the current minimum rates",UP rates for April to September 2025 not checked
+A5,"Plastic replaced per piece: 9 g for plates and bowls, 14 g for containers, 3 g for lids",Typical polystyrene and polypropylene item weights; not measured
+A6,"2X country and sector thresholds for India manufacturing: 30% for senior management and board, 30% for employment",2X Thresholds Tool not checked; global minimums are 30% and 25%
+A7,ESAP costs are planning estimates in Rs lakh,No quotes obtained
+A8,FTE equals headcount: all workers are full time,Roster shows no part-time workers
+A9,Lost time injury frequency rate counts lost time and serious injuries per million hours worked,Common practice

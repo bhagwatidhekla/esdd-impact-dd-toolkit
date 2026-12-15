@@ -1,0 +1,17 @@
+grievance_id,date,source,party,issue,status
+G01,2025-04-18,Worker,Contractor B,Wages paid late (March wages),Closed
+G02,2025-05-06,Worker,Contractor B,Wages paid late (April wages),Closed
+G03,2025-06-11,Worker,Contractor A,Overtime paid at single rate,Open
+G04,2025-07-03,Community,Village near plant,Odour from wet bagasse storage,Open
+G05,2025-07-22,Worker,Contractor B,No drinking water in packing hall,Closed
+G06,2025-08-19,Worker,Contractor A,Overtime paid at single rate,Open
+G07,2025-09-02,Community,Village near plant,Trucks at night on village road,Open
+G08,2025-09-25,Worker,Contractor B,Wages paid late (August wages),Closed
+G09,2025-10-14,Worker,Contractor A,Forced to work Sunday shifts in peak season,Open
+G10,2025-11-13,Worker,Contractor A,Press guards removed to speed up output,Closed
+G11,2025-11-20,Community,Village near plant,Black smoke from boiler,Open
+G12,2025-12-08,Worker,Contractor B,Wages paid late (November wages),Closed
+G13,2026-01-09,Worker,Company,Supervisor shouting at women packers,Open
+G14,2026-01-27,Community,Village near plant,Trucks at night on village road,Open
+G15,2026-02-16,Worker,Contractor B,Identity documents kept by contractor,Open
+G16,2026-03-05,Worker,Contractor A,Overtime paid at single rate,Open

@@ -1,0 +1,8 @@
+iris_id,metric,value,source
+PI3664,"Volume of Plastic Removed (plastic replaced, t)",552.5,Pieces sold x plastic weight per piece (A5)
+OI3160,Full-time Employees: Total,262.0,"Roster, incl. contract workers"
+OI6213,Full-time Employees: Female,83.0,Roster
+OI8251,Full-time Employees: Managers,7.0,Roster
+OI1571,Full-time Employees: Female Managers,2.0,Roster
+OI0263,Water Withdrawn (kL),59103.0,Borewell meter
+OI4724,Workers Earning a Living Wage or Higher,,Not measured: living wage benchmark not set

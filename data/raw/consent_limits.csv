@@ -1,0 +1,6 @@
+parameter,limit,type
+cod_mg_l,250.0,max
+bod_mg_l,30.0,max
+tss_mg_l,100.0,max
+ph_min,5.5,min
+ph_max,9.0,max

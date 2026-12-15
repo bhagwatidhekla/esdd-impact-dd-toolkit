@@ -1,0 +1,20 @@
+esap_id,finding_id,action,deadline,cost_lakh,completion_evidence
+A01,F2.1,"Move the three workers under 18 off night shift and away from the press hall at once, keep their pay, and verify ages for all contract workers",Before disbursement,1.0,Age records for every contract worker; no one under 18 at night or near presses
+A02,F2.2,Pay arrears to the 21 workers paid below the minimum wage and fix the contractor rate,Before disbursement,ARREARS,Payment proof per worker; March 2027 payroll at or above minimum
+A03,F2.4,"Return identity documents, stop compulsory Sunday shifts, and confirm through worker interviews",Before disbursement,0.5,Signed worker statements; interview record by an independent party
+A04,F4.1,Apply for and obtain the fire safety certificate; fix fire system gaps found in the inspection,Before disbursement,15.0,Valid fire NOC
+A05,F3.4,"Stop using the PFAS-based agent in EU grades, switch to a PFAS-free barrier, and retest to EU limits",Before disbursement,35.0,Purchase records with no PFAS agent; lab results below PPWR limits
+A06,F2.5,Fit interlocked guards on all hot and trimming presses; lock-out procedure and training,3 months,22.0,Guard audit; training records; LTIFR trend
+A07,F1.3,Add E&S clauses to labour contracts; renew Contractor B licence or replace the contractor,3 months,4.0,Signed contracts; valid licences
+A08,F3.6,Follow up the consent renewals and keep proof of timely application,3 months,1.0,Renewed consents
+A09,F1.1,Appoint an E&S lead and build an ESMS in line with PS1,6 months,18.0,ESMS manual; risk register; named lead
+A10,F1.2,Set up worker and community grievance channels with a log and response times,6 months,3.0,Grievance procedure; log with closure dates
+A11,F2.3,Cap weekly hours at 60 including overtime and pay overtime at double rate; hire for peak season,6 months,0.0,Hours register; payroll
+A12,F2.6,Add an external member to the Internal Committee; train supervisors on harassment,6 months,1.0,IC order; training records
+A13,F3.1,Upgrade the effluent treatment plant for monsoon loads,12 months,40.0,Twelve months of results within limits
+A14,F3.2,Recycle process water and add rainwater recharge to stay within the NOC,12 months,28.0,Meter readings within 150 kL a day
+A15,F3.3,Fit a bag filter on the boiler,12 months,30.0,Stack results within consent
+A16,F3.5,Bund chemical and diesel storage; get the missing safety data sheet,3 months,4.0,Site photos; SDS file
+A17,F4.2,Agree a truck timing plan with the village and cover wet bagasse storage,6 months,2.0,Plan; community meeting record
+A18,F2.7,Adopt a supplier code of conduct and get sign-off from the bagasse suppliers,12 months,2.0,Signed codes from all bagasse suppliers
+A19,F9.1,Remove the bagasse burning claim; agree impact metrics and a baseline with the investor,3 months,1.0,Revised marketing material; agreed metric set

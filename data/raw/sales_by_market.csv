@@ -1,0 +1,13 @@
+product_line,market,revenue_cr,uses_pfas_agent
+"Plates and bowls, standard grade",India,14.2,No
+"Plates and bowls, standard grade",EU,3.1,No
+"Plates and bowls, standard grade",US,1.9,No
+"Plates and bowls, oil and grease resistant",India,5.6,Yes
+"Plates and bowls, oil and grease resistant",EU,6.8,Yes
+"Plates and bowls, oil and grease resistant",US,3.2,Yes
+"Food containers and clamshells, oil and grease resistant",India,6.3,Yes
+"Food containers and clamshells, oil and grease resistant",EU,5.5,Yes
+"Food containers and clamshells, oil and grease resistant",US,4.4,Yes
+Cup lids,India,5.3,No
+Cup lids,EU,0.95,No
+Cup lids,US,1.15,No

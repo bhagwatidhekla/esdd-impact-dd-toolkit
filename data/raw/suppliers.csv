@@ -1,0 +1,10 @@
+supplier_id,supplier,supplies,tonnes_fy26,terms,code_of_conduct,audited
+S01,Sugar mill 1,Bagasse,1820.0,Contract,No,No
+S02,Sugar mill 2,Bagasse,1460.0,Contract,No,No
+S03,Sugar mill 3,Bagasse,980.0,Contract,No,No
+S04,Bagasse aggregator,Bagasse,660.0,Spot purchase,No,No
+S05,Chemical distributor 1,Fluorochemical agent and AKD,41.0,Purchase order,No,No
+S06,Chemical distributor 2,"PAE resin, biocide, defoamer",37.0,Purchase order,No,No
+S07,Transport contractor,Truck haulage,,Contract,No,No
+S08,Contractor A,Labour supply,,Contract,No,No
+S09,Contractor B,Labour supply,,Contract,No,No

@@ -1,0 +1,20 @@
+incident_id,date,fy,description,employer,gender,lost_days,class
+I01,2024-05-14,FY2024-25,Burn at hot press,Contractor A,M,4,Lost time
+I02,2024-07-02,FY2024-25,Slip on wet floor,Contractor B,F,2,Lost time
+I03,2024-09-19,FY2024-25,Hand caught in trimming press,Contractor A,M,12,Lost time
+I04,2024-11-08,FY2024-25,Burn at hot press,Contractor A,M,3,Lost time
+I05,2024-12-21,FY2024-25,Back strain lifting bales,Contractor B,M,5,Lost time
+I06,2025-02-11,FY2024-25,Forklift struck pallet rack,Company,M,2,Lost time
+I07,2024-08-30,FY2024-25,Minor cut,Company,F,0,First aid
+I08,2025-01-17,FY2024-25,Minor burn,Contractor A,M,0,First aid
+I09,2025-04-22,FY2025-26,Burn at hot press,Contractor A,M,3,Lost time
+I10,2025-06-09,FY2025-26,Slip on wet floor,Contractor B,F,4,Lost time
+I11,2025-07-28,FY2025-26,"Heat exhaustion, pulping hall",Contractor A,M,2,Lost time
+I12,2025-08-15,FY2025-26,Hand caught in trimming press,Contractor A,M,9,Lost time
+I13,2025-10-04,FY2025-26,Burn at hot press,Contractor A,M,5,Lost time
+I14,2025-11-12,FY2025-26,Finger amputation at hot press (guard bypassed),Contractor A,M,60,Serious
+I15,2025-12-03,FY2025-26,Back strain lifting bales,Contractor B,M,6,Lost time
+I16,2026-01-19,FY2025-26,Fall from loading dock,Contractor B,M,14,Lost time
+I17,2026-03-02,FY2025-26,Chemical splash to eye (caustic),Company,M,3,Lost time
+I18,2025-09-10,FY2025-26,Minor cut,Contractor B,F,0,First aid
+I19,2025-12-29,FY2025-26,Minor burn,Contractor A,M,0,First aid

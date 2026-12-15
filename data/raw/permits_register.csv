@@ -1,0 +1,10 @@
+permit_id,permit,authority,issued,valid_to,status,doc_id
+P01,Consent to Operate (Water Act 1974),UP Pollution Control Board,2023-04-01,2026-03-31,"Renewal applied 2026-02-12, pending",1.05
+P02,Consent to Operate (Air Act 1981),UP Pollution Control Board,2023-04-01,2026-03-31,"Renewal applied 2026-02-12, pending",1.05
+P03,Factory licence,"Directorate of Factories, UP",2025-01-01,2027-12-31,Valid,1.06
+P04,Boiler registration certificate,"Chief Inspector of Boilers, UP",2026-01-15,2027-01-14,Valid,1.07
+P05,Fire safety certificate (NOC),UP Fire and Emergency Services,2022-10-01,2025-09-30,"Expired, renewal not applied",4.02
+P06,Groundwater NOC (150 kL per day),Central Ground Water Authority,2024-07-01,2027-06-30,Valid,3.05
+P07,"Contract labour licence, Contractor A","Labour Department, UP",2025-04-01,2026-03-31,Renewed to 2027-03-31,2.06
+P08,"Contract labour licence, Contractor B","Labour Department, UP",2024-04-01,2025-03-31,"Expired, not renewed",2.06
+P09,Food contact compliance certificate (EU export grade),Third-party lab,2024-11-20,2025-11-19,Expired; last test before EU PFAS limits applied,3.09

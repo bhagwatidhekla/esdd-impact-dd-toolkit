@@ -1,0 +1,20 @@
+finding_id,scope_id,reference,finding,indicator,trigger_min,severity,likelihood,red_flag_category,evidence,value,triggered,score,rating,red_flag
+F1.1,1,PS1 paras 6-24,"No E&S management system: no risk register, procedures or named E&S lead",esms_docs_missing,1.0,3,4,,ESDD-1.02; ESDD-1.04; ESDD-1.08,3.0,True,12,High,False
+F1.2,1,PS1 para 35; PS2 para 20,Grievances stay open and there is no channel for neighbours,open_grievances,1.0,2,4,,ESDD-1.10; ESDD-1.11,10.0,True,8,Medium,False
+F1.3,1,PS2 paras 24-26,"Labour contractors are not managed: one licence expired, no E&S clauses",expired_contractor_licences,1.0,3,3,,ESDD-2.05; ESDD-2.06,1.0,True,9,High,False
+F2.1,2,PS2 para 21,Workers under 18 on night shift in the packing hall next to the hot presses,under_18,1.0,4,4,Child labour,ESDD-2.02; ESDD-2.07,3.0,True,16,High,True
+F2.2,2,PS2 para 10,Contract workers paid below the Uttar Pradesh minimum wage,below_min_wage,1.0,3,4,Legal non-compliance,ESDD-2.03,21.0,True,12,High,True
+F2.3,2,PS2 para 10,Long hours in the peak season on the press line,share_weeks_over_60,0.1,3,4,,ESDD-2.04,0.1544,True,12,High,False
+F2.4,2,PS2 para 22,Signs of forced labour: identity documents kept by a contractor and compulsory Sunday shifts,forced_labour_signals,1.0,4,3,Forced labour,ESDD-1.10; ESDD-2.05,2.0,True,12,High,True
+F2.5,2,PS2 para 23,Rising injury rate and an amputation at a hot press with the guard bypassed,serious_injuries,1.0,4,3,Serious injury,ESDD-2.09; ESDD-2.10; ESDD-2.11,1.0,True,12,High,True
+F2.6,2,PS2 paras 15-17; 2X Basic ESG,Harassment risk: Internal Committee has no external member and a complaint is open,posh_gaps,1.0,3,3,,ESDD-2.08; ESDD-1.10,2.0,True,9,High,False
+F2.7,2,PS2 paras 27-29,"No supplier code of conduct for bagasse supply, where cane field labour is a known risk",suppliers_without_code,1.0,3,2,,ESDD-2.12,9.0,True,6,Medium,False
+F3.1,3,PS3 para 10,Treated effluent above consent limits for COD and BOD,effluent_exceed_months,1.0,3,4,,ESDD-3.03,4.0,True,12,High,False
+F3.2,3,PS3 para 9,Groundwater use above the 150 kL a day NOC limit,water_exceed_months,1.0,3,4,,ESDD-3.05,10.0,True,12,High,False
+F3.3,3,PS3 para 10,Boiler stack particulate above the consent condition,stack_exceed_quarters,1.0,2,3,,ESDD-3.04,2.0,True,6,Medium,False
+F3.4,3,PS3 para 13; EU PPWR,PFAS-based barrier agent in grease resistant grades sold to the EU after PFAS limits applied,eu_pfas_revenue_cr,0.01,4,4,Market access,ESDD-3.06; ESDD-3.08; ESDD-3.09,12.3,True,16,High,True
+F3.5,3,PS3 para 13,Chemicals stored without bunding and one without a safety data sheet,chem_gaps,1.0,2,3,,ESDD-3.06,3.0,True,6,Medium,False
+F3.6,3,PS1 para 6; national law,Water and Air consents expired on 31 March 2026; renewals pending,expired_consents,1.0,3,2,,ESDD-1.05,2.0,True,6,Medium,False
+F4.1,4,PS4 para 11,Fire safety certificate expired in September 2025 and no renewal applied,expired_fire_noc,1.0,4,3,Operating without a permit,ESDD-4.01; ESDD-4.02,1.0,True,12,High,True
+F4.2,4,PS4 paras 5-6,Night truck traffic and odour complaints from the nearby village,community_grievances,1.0,2,4,,ESDD-1.10; ESDD-4.03,4.0,True,8,Medium,False
+F9.1,9,OPIM Principle 4; CCPA guidelines 2024,Impact claim that bagasse is saved from burning is not supported,bagasse_claim_unsupported,1.0,2,4,,ESDD-9.01; ESDD-9.06,1.0,True,8,Medium,False

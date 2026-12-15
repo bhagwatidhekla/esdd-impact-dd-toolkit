@@ -1,0 +1,10 @@
+role,name,share,gender
+Shareholder,"Founder 1 (woman, Director Operations)",0.34,F
+Shareholder,Founder 2 (Managing Director),0.46,M
+Shareholder,Angel investors,0.2,Mixed
+Founder,"Founder 1 (woman, Director Operations)",,F
+Founder,Founder 2 (Managing Director),,M
+Board,Managing Director,,M
+Board,Director Operations,,F
+Board,Angel nominee,,M
+Board,Independent director,,M

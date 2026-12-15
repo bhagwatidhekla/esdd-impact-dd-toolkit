@@ -1,0 +1,8 @@
+chem_id,chemical,use,annual_t,pfas,sds_available,bunded_storage
+C01,Fluorochemical oil and grease resistant agent (short-chain fluoropolymer dispersion),Barrier for oil and grease grade,18.6,Yes,Yes,Yes
+C02,Alkyl ketene dimer (AKD) sizing emulsion,Water resistance,22.4,No,Yes,Yes
+C03,Polyamide-epichlorohydrin (PAE) wet strength resin,Wet strength,31.0,No,Yes,Yes
+C04,Caustic soda lye 48%,Pulp washing and cleaning,44.0,No,Yes,No
+C05,Isothiazolinone biocide,Slime control,2.1,No,No,Yes
+C06,Silicone defoamer,Process aid,3.8,No,Yes,Yes
+C07,High speed diesel,Generator and forklifts,96.0,No,Yes,No

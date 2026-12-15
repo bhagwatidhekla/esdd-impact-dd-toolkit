@@ -1,0 +1,47 @@
+doc_id,scope_id,request,why_we_ask,status
+ESDD-1.01,1,"Company profile: products, sites, capacity and organisation chart",Defines the scope of the assessment,Received
+ESDD-1.02,1,Environmental and social policy signed by management,PS1 para 6: policy that defines E&S objectives,Partial
+ESDD-1.03,1,Audited financial statements FY2025-26,Size of the business and capacity to fund the ESAP,Received
+ESDD-1.04,1,E&S risk register and procedures (ESMS manual),PS1 paras 7-12: identify risks and impacts and manage them,Not received
+ESDD-1.05,1,Consents to Operate under the Water Act and Air Act with conditions,Legal licence to operate and its conditions,Received
+ESDD-1.06,1,Factory licence,Legal licence to operate,Received
+ESDD-1.07,1,Boiler registration certificate,Pressure equipment safety,Received
+ESDD-1.08,1,Name and role of the person responsible for E&S,PS1 para 17: organisational capacity,Not received
+ESDD-1.09,1,Legal compliance register and any notices from regulators in the last 3 years,Open legal issues,Partial
+ESDD-1.10,1,Worker and community grievance logs,PS1 para 35 and PS2 para 20: grievance mechanisms,Received
+ESDD-1.11,1,Stakeholder engagement records with neighbours,PS1 paras 25-31,Not received
+ESDD-2.01,2,HR policy and manual,PS2 para 8,Received
+ESDD-2.02,2,"Workforce list with employer, role, gender, age and skill level",PS2 paras 10-21: workforce profile and age checks,Received
+ESDD-2.03,2,Payroll for March 2026 for employees and contract workers,PS2 para 10: wages and benefits; state minimum wages,Received
+ESDD-2.04,2,Attendance and hours register for the peak quarter,PS2 para 10: hours of work and overtime,Received
+ESDD-2.05,2,Contracts with labour contractors,PS2 paras 24-26: workers engaged by third parties,Partial
+ESDD-2.06,2,Contract labour licences,Legal compliance for contract labour,Received
+ESDD-2.07,2,Age verification records for contract workers,PS2 para 21: child labour,Not received
+ESDD-2.08,2,POSH policy and Internal Committee constitution,Sexual Harassment of Women at Workplace Act 2013; 2X GBVH safeguarding,Received
+ESDD-2.09,2,Incident register and man-hours for two years,PS2 para 23: occupational health and safety,Received
+ESDD-2.10,2,Hazard identification and risk assessment for the press line,PS2 para 23,Not received
+ESDD-2.11,2,Machine guarding and lock-out procedures,PS2 para 23,Partial
+ESDD-2.12,2,Supplier list and any supplier code of conduct,PS2 paras 27-29: supply chain,Received
+ESDD-3.01,3,Production register FY2025-26,Resource efficiency baseline,Received
+ESDD-3.02,3,Electricity and fuel bills FY2025-26,PS3 para 6: resource efficiency; GHG,Received
+ESDD-3.03,3,Treated effluent test reports (monthly),PS3 para 10: pollution prevention; consent limits,Received
+ESDD-3.04,3,Boiler stack monitoring reports,PS3 para 10; consent conditions,Received
+ESDD-3.05,3,Groundwater NOC and borewell meter readings,PS3 para 9: water consumption,Received
+ESDD-3.06,3,Chemical register with safety data sheets,PS3 para 13: hazardous materials management,Partial
+ESDD-3.07,3,Waste records (sludge and rejects),PS3 para 12,Partial
+ESDD-3.08,3,Sales by product and market,Export market rules for food contact materials,Received
+ESDD-3.09,3,Food contact and compostability test certificates,EU PPWR PFAS limits; product claims,Partial
+ESDD-4.01,4,Emergency response and fire safety plan,PS4 para 11,Partial
+ESDD-4.02,4,Fire safety certificate (NOC),Life safety; legal compliance,Received
+ESDD-4.03,4,Traffic management plan for trucks,PS4 paras 5-6: community health and safety,Not received
+ESDD-4.04,4,Security arrangements,PS4 paras 12-14,Received
+ESDD-5.01,5,Land title and lease for the plant plot,PS5 applicability,Received
+ESDD-6.01,6,Site location map and any protected area screening,PS6 applicability,Received
+ESDD-7.01,7,Screening for Indigenous Peoples near the site,PS7 applicability,Received
+ESDD-8.01,8,Chance finds procedure for any new construction,PS8 applicability,Not applicable
+ESDD-9.01,9,Theory of change and impact claims used in marketing,OPIM Principle 4; CCPA greenwashing guidelines 2024,Received
+ESDD-9.02,9,Units sold by product line,IRIS+ impact metrics,Received
+ESDD-9.03,9,Shareholding pattern and board list,2X Criteria 1A and 2B,Received
+ESDD-9.04,9,Senior management list with gender,2X Criterion 2A,Received
+ESDD-9.05,9,"Gender-related policies (equal pay, maternity, flexible work)",2X Governance and Accountability,Partial
+ESDD-9.06,9,Bagasse sourcing and what mills did with bagasse before,Impact contribution (additionality),Partial

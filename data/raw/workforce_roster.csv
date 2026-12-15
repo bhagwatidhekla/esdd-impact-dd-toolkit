@@ -1,0 +1,263 @@
+worker_id,employer,department,gender,skill,wage,age,shift
+W001,Company,Management,F,Skilled,180000,23,Day
+W002,Company,Management,F,Skilled,178000,32,Day
+W003,Company,Management,M,Skilled,107000,45,Day
+W004,Company,Management,M,Skilled,234000,46,Day
+W005,Company,Management,M,Skilled,132000,21,Day
+W006,Company,Management,M,Skilled,145000,45,Day
+W007,Company,Management,M,Skilled,222000,28,Day
+W008,Company,Supervision and quality,F,Skilled,43000,45,Day
+W009,Company,Supervision and quality,F,Skilled,36000,25,Day
+W010,Company,Supervision and quality,F,Skilled,45000,29,Day
+W011,Company,Supervision and quality,F,Skilled,42000,46,Day
+W012,Company,Supervision and quality,M,Skilled,41000,35,Day
+W013,Company,Supervision and quality,M,Skilled,43000,28,Day
+W014,Company,Supervision and quality,M,Skilled,46000,20,Day
+W015,Company,Supervision and quality,M,Skilled,35000,22,Day
+W016,Company,Supervision and quality,M,Skilled,45000,46,Day
+W017,Company,Supervision and quality,M,Skilled,29000,23,Day
+W018,Company,Supervision and quality,M,Skilled,38000,46,Day
+W019,Company,Supervision and quality,M,Skilled,39000,35,Day
+W020,Company,Supervision and quality,M,Skilled,42000,36,Day
+W021,Company,Supervision and quality,M,Skilled,36000,28,Day
+W022,Company,Supervision and quality,M,Skilled,35000,23,Day
+W023,Company,Supervision and quality,M,Skilled,35000,50,Day
+W024,Company,Supervision and quality,M,Skilled,37000,47,Day
+W025,Company,Pressing and maintenance,F,Semi-skilled,15220,39,Day
+W026,Company,Pressing and maintenance,F,Semi-skilled,17920,47,Day
+W027,Company,Pressing and maintenance,F,Skilled,20380,49,Day
+W028,Company,Pressing and maintenance,M,Semi-skilled,17240,32,Day
+W029,Company,Pressing and maintenance,M,Semi-skilled,18740,43,Day
+W030,Company,Pressing and maintenance,M,Semi-skilled,16000,32,Night
+W031,Company,Pressing and maintenance,M,Skilled,18190,33,Day
+W032,Company,Pressing and maintenance,M,Skilled,18780,43,Night
+W033,Company,Pressing and maintenance,M,Skilled,20530,45,Day
+W034,Company,Pressing and maintenance,M,Semi-skilled,17050,34,Night
+W035,Company,Pressing and maintenance,M,Semi-skilled,17610,34,Day
+W036,Company,Pressing and maintenance,M,Skilled,18470,40,Day
+W037,Company,Pressing and maintenance,M,Skilled,17610,20,Night
+W038,Company,Pressing and maintenance,M,Semi-skilled,15620,50,Night
+W039,Company,Pressing and maintenance,M,Skilled,17060,34,Day
+W040,Company,Pressing and maintenance,M,Skilled,19310,24,Night
+W041,Company,Pressing and maintenance,M,Semi-skilled,15860,48,Day
+W042,Company,Pressing and maintenance,M,Semi-skilled,16160,48,Day
+W043,Company,Pressing and maintenance,M,Skilled,18460,50,Day
+W044,Company,Pressing and maintenance,M,Semi-skilled,17570,33,Night
+W045,Company,Pressing and maintenance,M,Skilled,21010,47,Night
+W046,Company,Pressing and maintenance,M,Semi-skilled,15610,25,Day
+W047,Company,Pressing and maintenance,M,Skilled,21420,37,Day
+W048,Company,Pressing and maintenance,M,Skilled,18660,45,Night
+W049,Company,Pressing and maintenance,M,Skilled,19350,41,Night
+W050,Company,Pressing and maintenance,M,Semi-skilled,15950,26,Day
+W051,Company,Pressing and maintenance,M,Semi-skilled,18620,42,Day
+W052,Company,Pressing and maintenance,M,Skilled,19460,50,Day
+W053,Company,Pressing and maintenance,M,Skilled,17750,32,Night
+W054,Company,Pressing and maintenance,M,Skilled,18920,33,Day
+W055,Company,Pressing and maintenance,M,Semi-skilled,18350,49,Night
+W056,Company,Pressing and maintenance,M,Semi-skilled,17060,43,Night
+W057,Company,Pressing and maintenance,M,Semi-skilled,18430,37,Day
+W058,Company,Pressing and maintenance,M,Skilled,19780,31,Day
+W059,Company,Pressing and maintenance,M,Skilled,17350,39,Day
+W060,Company,Pressing and maintenance,M,Skilled,19410,43,Night
+W061,Company,Pressing and maintenance,M,Skilled,17450,32,Night
+W062,Company,Pressing and maintenance,M,Skilled,18680,32,Night
+W063,Company,Pressing and maintenance,M,Skilled,18650,28,Day
+W064,Company,Pressing and maintenance,M,Skilled,17190,31,Day
+W065,Contractor A,Pressing and finishing,F,Unskilled,12490,35,Night
+W066,Contractor A,Pressing and finishing,F,Semi-skilled,13090,42,Night
+W067,Contractor A,Pressing and finishing,F,Semi-skilled,12570,24,Day
+W068,Contractor A,Pressing and finishing,F,Semi-skilled,13030,27,Night
+W069,Contractor A,Pressing and finishing,F,Unskilled,11410,21,Night
+W070,Contractor A,Pressing and finishing,F,Unskilled,11960,26,Night
+W071,Contractor A,Pressing and finishing,F,Semi-skilled,12690,20,Day
+W072,Contractor A,Pressing and finishing,F,Unskilled,12080,50,Day
+W073,Contractor A,Pressing and finishing,F,Semi-skilled,12490,28,Night
+W074,Contractor A,Pressing and finishing,F,Semi-skilled,13830,31,Day
+W075,Contractor A,Pressing and finishing,F,Semi-skilled,13250,27,Day
+W076,Contractor A,Pressing and finishing,F,Semi-skilled,13820,26,Night
+W077,Contractor A,Pressing and finishing,F,Unskilled,12390,49,Day
+W078,Contractor A,Pressing and finishing,F,Semi-skilled,13480,21,Night
+W079,Contractor A,Pressing and finishing,F,Semi-skilled,13760,41,Day
+W080,Contractor A,Pressing and finishing,F,Semi-skilled,12770,49,Night
+W081,Contractor A,Pressing and finishing,F,Unskilled,11450,22,Night
+W082,Contractor A,Pressing and finishing,F,Semi-skilled,12550,35,Day
+W083,Contractor A,Pressing and finishing,M,Unskilled,11860,50,Day
+W084,Contractor A,Pressing and finishing,M,Unskilled,12400,27,Night
+W085,Contractor A,Pressing and finishing,M,Unskilled,12060,44,Night
+W086,Contractor A,Pressing and finishing,M,Semi-skilled,12480,51,Day
+W087,Contractor A,Pressing and finishing,M,Unskilled,12330,25,Day
+W088,Contractor A,Pressing and finishing,M,Semi-skilled,12830,48,Day
+W089,Contractor A,Pressing and finishing,M,Semi-skilled,13810,37,Day
+W090,Contractor A,Pressing and finishing,M,Unskilled,12370,48,Day
+W091,Contractor A,Pressing and finishing,M,Semi-skilled,13360,45,Night
+W092,Contractor A,Pressing and finishing,M,Semi-skilled,13390,37,Day
+W093,Contractor A,Pressing and finishing,M,Semi-skilled,12850,46,Night
+W094,Contractor A,Pressing and finishing,M,Unskilled,11830,32,Day
+W095,Contractor A,Pressing and finishing,M,Semi-skilled,12370,22,Day
+W096,Contractor A,Pressing and finishing,M,Unskilled,12450,30,Night
+W097,Contractor A,Pressing and finishing,M,Unskilled,12640,44,Day
+W098,Contractor A,Pressing and finishing,M,Semi-skilled,12520,26,Night
+W099,Contractor A,Pressing and finishing,M,Unskilled,12590,31,Day
+W100,Contractor A,Pressing and finishing,M,Semi-skilled,12530,34,Day
+W101,Contractor A,Pressing and finishing,M,Semi-skilled,13160,21,Day
+W102,Contractor A,Pressing and finishing,M,Unskilled,11830,32,Day
+W103,Contractor A,Pressing and finishing,M,Semi-skilled,12770,26,Night
+W104,Contractor A,Pressing and finishing,M,Unskilled,11520,28,Night
+W105,Contractor A,Pressing and finishing,M,Semi-skilled,12900,32,Night
+W106,Contractor A,Pressing and finishing,M,Unskilled,12170,29,Night
+W107,Contractor A,Pressing and finishing,M,Semi-skilled,13250,50,Day
+W108,Contractor A,Pressing and finishing,M,Unskilled,12080,28,Day
+W109,Contractor A,Pressing and finishing,M,Unskilled,11490,31,Day
+W110,Contractor A,Pressing and finishing,M,Semi-skilled,12880,31,Night
+W111,Contractor A,Pressing and finishing,M,Semi-skilled,13130,39,Day
+W112,Contractor A,Pressing and finishing,M,Semi-skilled,13910,47,Day
+W113,Contractor A,Pressing and finishing,M,Semi-skilled,12820,35,Night
+W114,Contractor A,Pressing and finishing,M,Unskilled,12650,50,Night
+W115,Contractor A,Pressing and finishing,M,Unskilled,11630,20,Day
+W116,Contractor A,Pressing and finishing,M,Semi-skilled,13850,31,Night
+W117,Contractor A,Pressing and finishing,M,Semi-skilled,13810,41,Day
+W118,Contractor A,Pressing and finishing,M,Unskilled,12640,22,Day
+W119,Contractor A,Pressing and finishing,M,Unskilled,11680,43,Day
+W120,Contractor A,Pressing and finishing,M,Semi-skilled,12500,27,Night
+W121,Contractor A,Pressing and finishing,M,Unskilled,12240,39,Day
+W122,Contractor A,Pressing and finishing,M,Semi-skilled,13230,39,Day
+W123,Contractor A,Pressing and finishing,M,Semi-skilled,12720,46,Night
+W124,Contractor A,Pressing and finishing,M,Semi-skilled,12690,48,Day
+W125,Contractor A,Pressing and finishing,M,Semi-skilled,12760,51,Day
+W126,Contractor A,Pressing and finishing,M,Semi-skilled,12740,23,Day
+W127,Contractor A,Pressing and finishing,M,Semi-skilled,13530,25,Night
+W128,Contractor A,Pressing and finishing,M,Semi-skilled,12890,31,Night
+W129,Contractor A,Pressing and finishing,M,Unskilled,11630,24,Day
+W130,Contractor A,Pressing and finishing,M,Semi-skilled,12840,21,Day
+W131,Contractor A,Pressing and finishing,M,Unskilled,12610,36,Day
+W132,Contractor A,Pressing and finishing,M,Unskilled,12670,23,Night
+W133,Contractor A,Pressing and finishing,M,Semi-skilled,13460,22,Night
+W134,Contractor A,Pressing and finishing,M,Unskilled,11970,20,Day
+W135,Contractor A,Pressing and finishing,M,Semi-skilled,12370,32,Day
+W136,Contractor A,Pressing and finishing,M,Unskilled,12260,41,Day
+W137,Contractor A,Pressing and finishing,M,Unskilled,11900,50,Night
+W138,Contractor A,Pressing and finishing,M,Semi-skilled,12480,22,Day
+W139,Contractor A,Pressing and finishing,M,Semi-skilled,12910,41,Day
+W140,Contractor A,Pressing and finishing,M,Semi-skilled,12650,24,Day
+W141,Contractor A,Pressing and finishing,M,Unskilled,11470,25,Day
+W142,Contractor A,Pressing and finishing,M,Unskilled,12150,40,Night
+W143,Contractor A,Pressing and finishing,M,Unskilled,11750,49,Night
+W144,Contractor A,Pressing and finishing,M,Semi-skilled,13910,49,Day
+W145,Contractor A,Pressing and finishing,M,Semi-skilled,13770,40,Day
+W146,Contractor A,Pressing and finishing,M,Semi-skilled,13880,45,Day
+W147,Contractor A,Pressing and finishing,M,Semi-skilled,12500,50,Day
+W148,Contractor A,Pressing and finishing,M,Semi-skilled,13460,45,Day
+W149,Contractor A,Pressing and finishing,M,Unskilled,12080,23,Night
+W150,Contractor A,Pressing and finishing,M,Semi-skilled,13270,32,Night
+W151,Contractor A,Pressing and finishing,M,Semi-skilled,13610,27,Day
+W152,Contractor A,Pressing and finishing,M,Semi-skilled,13580,27,Day
+W153,Contractor A,Pressing and finishing,M,Unskilled,12430,39,Day
+W154,Contractor A,Pressing and finishing,M,Unskilled,11400,22,Night
+W155,Contractor A,Pressing and finishing,M,Semi-skilled,13120,31,Night
+W156,Contractor A,Pressing and finishing,M,Unskilled,12320,21,Night
+W157,Contractor A,Pressing and finishing,M,Semi-skilled,13840,42,Night
+W158,Contractor A,Pressing and finishing,M,Semi-skilled,12570,46,Day
+W159,Contractor A,Pressing and finishing,M,Semi-skilled,13060,51,Day
+W160,Contractor A,Pressing and finishing,M,Unskilled,11400,22,Day
+W161,Contractor A,Pressing and finishing,M,Unskilled,12590,32,Day
+W162,Contractor A,Pressing and finishing,M,Unskilled,11310,44,Day
+W163,Contractor A,Pressing and finishing,M,Unskilled,12340,43,Night
+W164,Contractor A,Pressing and finishing,M,Semi-skilled,13490,45,Night
+W165,Contractor A,Pressing and finishing,M,Unskilled,11620,36,Day
+W166,Contractor A,Pressing and finishing,M,Semi-skilled,12410,40,Night
+W167,Contractor A,Pressing and finishing,M,Semi-skilled,12600,20,Night
+W168,Contractor A,Pressing and finishing,M,Semi-skilled,13520,51,Day
+W169,Contractor A,Pressing and finishing,M,Semi-skilled,13650,33,Night
+W170,Contractor A,Pressing and finishing,M,Unskilled,12310,45,Night
+W171,Contractor A,Pressing and finishing,M,Semi-skilled,12800,37,Day
+W172,Contractor A,Pressing and finishing,M,Semi-skilled,13570,44,Day
+W173,Contractor A,Pressing and finishing,M,Semi-skilled,12630,27,Day
+W174,Contractor A,Pressing and finishing,M,Semi-skilled,13160,47,Day
+W175,Contractor A,Pressing and finishing,M,Semi-skilled,13700,51,Day
+W176,Contractor A,Pressing and finishing,M,Unskilled,12670,24,Day
+W177,Contractor A,Pressing and finishing,M,Semi-skilled,13700,25,Night
+W178,Contractor A,Pressing and finishing,M,Unskilled,12650,35,Day
+W179,Contractor A,Pressing and finishing,M,Semi-skilled,12540,45,Night
+W180,Contractor A,Pressing and finishing,M,Semi-skilled,13280,51,Day
+W181,Contractor A,Pressing and finishing,M,Semi-skilled,12610,40,Day
+W182,Contractor A,Pressing and finishing,M,Semi-skilled,13410,40,Night
+W183,Contractor B,"Packing, loading and housekeeping",F,Unskilled,10400,27,Day
+W184,Contractor B,"Packing, loading and housekeeping",F,Unskilled,10400,28,Day
+W185,Contractor B,"Packing, loading and housekeeping",F,Unskilled,10400,51,Day
+W186,Contractor B,"Packing, loading and housekeeping",F,Unskilled,10400,30,Night
+W187,Contractor B,"Packing, loading and housekeeping",F,Unskilled,10400,50,Day
+W188,Contractor B,"Packing, loading and housekeeping",F,Unskilled,10400,28,Night
+W189,Contractor B,"Packing, loading and housekeeping",F,Unskilled,10400,41,Day
+W190,Contractor B,"Packing, loading and housekeeping",F,Unskilled,10400,34,Night
+W191,Contractor B,"Packing, loading and housekeeping",F,Unskilled,10400,35,Day
+W192,Contractor B,"Packing, loading and housekeeping",F,Unskilled,10400,39,Day
+W193,Contractor B,"Packing, loading and housekeeping",F,Unskilled,10400,33,Day
+W194,Contractor B,"Packing, loading and housekeeping",F,Unskilled,10400,25,Night
+W195,Contractor B,"Packing, loading and housekeeping",F,Unskilled,10400,51,Day
+W196,Contractor B,"Packing, loading and housekeeping",F,Unskilled,10400,32,Night
+W197,Contractor B,"Packing, loading and housekeeping",F,Unskilled,10400,47,Day
+W198,Contractor B,"Packing, loading and housekeeping",F,Unskilled,10400,46,Day
+W199,Contractor B,"Packing, loading and housekeeping",F,Unskilled,10400,36,Day
+W200,Contractor B,"Packing, loading and housekeeping",F,Unskilled,10400,34,Day
+W201,Contractor B,"Packing, loading and housekeeping",F,Unskilled,10400,38,Night
+W202,Contractor B,"Packing, loading and housekeeping",F,Unskilled,10400,33,Day
+W203,Contractor B,"Packing, loading and housekeeping",F,Unskilled,10400,24,Day
+W204,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11420,36,Night
+W205,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11090,27,Day
+W206,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11600,43,Night
+W207,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11860,50,Night
+W208,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11170,48,Night
+W209,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11050,22,Night
+W210,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11070,36,Day
+W211,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11330,22,Day
+W212,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11140,47,Day
+W213,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11760,28,Night
+W214,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11640,34,Night
+W215,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11500,34,Night
+W216,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11180,24,Day
+W217,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11430,34,Night
+W218,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11320,49,Day
+W219,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11640,47,Day
+W220,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11770,25,Day
+W221,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11080,38,Day
+W222,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11760,32,Day
+W223,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11700,38,Day
+W224,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11500,30,Night
+W225,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11880,33,Day
+W226,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11600,47,Night
+W227,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11080,27,Night
+W228,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11310,24,Night
+W229,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11610,26,Day
+W230,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11570,35,Day
+W231,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11600,45,Night
+W232,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11720,36,Night
+W233,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11530,48,Night
+W234,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11850,26,Day
+W235,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11560,51,Night
+W236,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11460,38,Night
+W237,Contractor B,"Packing, loading and housekeeping",M,Unskilled,11030,25,Day
+W238,Contractor B,"Packing, loading and housekeeping",M,Unskilled,11460,31,Night
+W239,Contractor B,"Packing, loading and housekeeping",M,Unskilled,11520,39,Day
+W240,Contractor B,"Packing, loading and housekeeping",M,Unskilled,11300,35,Night
+W241,Contractor B,"Packing, loading and housekeeping",M,Unskilled,11050,51,Night
+W242,Contractor B,"Packing, loading and housekeeping",M,Unskilled,11150,43,Day
+W243,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11420,17,Night
+W244,Contractor B,"Packing, loading and housekeeping",M,Unskilled,11240,17,Night
+W245,Contractor B,"Packing, loading and housekeeping",F,Unskilled,11110,17,Day
+W246,Contractor B,"Packing, loading and housekeeping",M,Unskilled,11550,41,Night
+W247,Contractor B,"Packing, loading and housekeeping",M,Unskilled,11820,29,Day
+W248,Contractor B,"Packing, loading and housekeeping",M,Unskilled,11080,35,Night
+W249,Contractor B,"Packing, loading and housekeeping",M,Unskilled,11550,28,Night
+W250,Contractor B,"Packing, loading and housekeeping",M,Unskilled,11470,43,Day
+W251,Contractor B,"Packing, loading and housekeeping",M,Unskilled,11420,49,Night
+W252,Contractor B,"Packing, loading and housekeeping",M,Unskilled,11110,42,Day
+W253,Contractor B,"Packing, loading and housekeeping",M,Unskilled,11170,21,Day
+W254,Contractor B,"Packing, loading and housekeeping",M,Unskilled,11670,41,Day
+W255,Contractor B,"Packing, loading and housekeeping",M,Unskilled,11090,26,Day
+W256,Contractor B,"Packing, loading and housekeeping",M,Unskilled,11090,49,Day
+W257,Contractor B,"Packing, loading and housekeeping",M,Unskilled,11030,30,Night
+W258,Contractor B,"Packing, loading and housekeeping",M,Unskilled,11480,30,Day
+W259,Contractor B,"Packing, loading and housekeeping",M,Unskilled,11820,30,Night
+W260,Contractor B,"Packing, loading and housekeeping",M,Unskilled,11060,33,Night
+W261,Contractor B,"Packing, loading and housekeeping",M,Unskilled,11090,29,Night
+W262,Contractor B,"Packing, loading and housekeeping",M,Unskilled,11070,34,Day

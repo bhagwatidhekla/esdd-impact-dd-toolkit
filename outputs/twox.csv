@@ -1,0 +1,8 @@
+criterion,name,value,threshold,met,note
+1A,Entrepreneurship: share of women ownership,0.34,0.51,False,
+1B,Entrepreneurship: business founded by a woman,0.5,0.5,True,
+2A,Leadership: women in senior management,0.2857,0.3,False,
+2B,Leadership: women on the board,0.25,0.3,False,
+3,"Employment: women in the workforce, plus a quality indicator",0.3168,0.3,False,"Share is above the threshold, but no quality indicator beyond the law"
+4,Supply chain: commitment plus a quality indicator,,,False,No supply chain gender commitment
+5,Products and services for women and girls,,,False,Products are not designed for women
